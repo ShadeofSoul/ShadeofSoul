@@ -22,13 +22,47 @@
 </p> -->
 
 
-
 <h3>
+  🧰 My Skills
+</h3>
+
+[![Languages](https://skillicons.dev/icons?i=js,ts,python,c,cpp,html,css,scss,bash,matlab)](https://skillicons.dev)
+
+**Frontend / UI**
+
+[![Frontend](https://skillicons.dev/icons?i=react,vue,nextjs,jquery,mui,tailwind,bootstrap,styledcomponents)](https://skillicons.dev)
+
+**Build / Dev Tools**
+
+[![Tools](https://skillicons.dev/icons?i=vite,webpack,yarn,npm,git,vscode,visualstudio,vim,linux)](https://skillicons.dev)
+
+**Backend / Runtime / API**
+
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,graphql,nginx)](https://skillicons.dev)
+
+**DevOps / Cloud / CI**
+
+[![DevOps](https://skillicons.dev/icons?i=docker,jenkins,aws)](https://skillicons.dev)
+
+**Databases / Backend Services**
+
+[![DB](https://skillicons.dev/icons?i=firebase)](https://skillicons.dev)
+
+**Testing**
+
+[![Testing](https://skillicons.dev/icons?i=jest)](https://skillicons.dev)
+
+**Other / Specialized**
+
+[![Other](https://skillicons.dev/icons?i=electron,reactivex,opencv,figma,notion,md)](https://skillicons.dev)
+
+
+<!-- <h3>
   🧰 My Skills
 </h3> 
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,scss,react,vite,webpack,vue,ts,python,firebase,graphql,vscode,git,mui,tailwind,bootstrap,styledcomponents,jquery,figma,matlab,visualstudio,cpp,c,linux,vim,bash,express,docker,nodejs)](https://skillicons.dev)
-
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,scss,react,electron,jenkins,vite,reactivex,webpack,nextjs,vue,ts,python,firebase,graphql,vscode,git,mui,tailwind,bootstrap,aws,c,cpp,styledcomponents,jquery,jest,figma,matlab,md,visualstudio,cpp,c,linux,yarn,vim,bash,express,docker,nodejs,nginx,notion,npm,opencv)](https://skillicons.dev)
+ -->
 
 
   <h3>💻 GitHub Profile Stats</h3>
