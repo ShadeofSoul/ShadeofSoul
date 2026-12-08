@@ -10,21 +10,16 @@
 
 
 
-# Hi there 👋 I'm  [Aizhan Moinokova](https://portfolio-psi-hazel-97.vercel.app)  😀
+# Hi there 👋 I'm  [Aizhan Moinokova]  😀
 
-<h3> :email: Find me on:
-</h3>
-
-
-
+<!-- 
 <p align="center">
    <a href="https://career.habr.com/shade-soul" target="_blank"><img src="https://img.shields.io/badge/-HabrCareer-%230077B5?style=for-the-badge&logo=habr&logoColor=white" target="_blank">  </a>
-<!--      <a href="https://www.instagram.com/badliar__m" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%230077B5?style=for-the-badge&logo=instagram&logoColor=pink" target="_blank">  </a> -->
+     <a href="https://www.instagram.com/badliar__m" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%230077B5?style=for-the-badge&logo=instagram&logoColor=pink" target="_blank">  </a>
      <a href="https://t.me/zerointhedenominator" target="_blank"><img src="https://img.shields.io/badge/-Telegram-%230077B5?style=for-the-badge&logo=telegram&logoColor=black" target="_blank">  </a>
      <a href="https://gitlab.com/ShadeSoul" target="_blank"><img src="https://img.shields.io/badge/-GitLab-%230077B5?style=for-the-badge&logo=gitlab&logoColor=orange" target="_blank">  </a>
     <a href="https://portfolio-psi-hazel-97.vercel.app" target="_blank"><img src="https://img.shields.io/badge/-Visit_My_Web_Site-%230077B5?style=for-the-badge&logo=web&logoColor=black" target="_blank">  </a>
-
-</p>
+</p> -->
 
 
 
@@ -32,13 +27,8 @@
   🧰 My Skills
 </h3> 
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,scss,react,vite,ts,firebase,graphql,vscode,git,mui,tailwind,bootstrap,styledcomponents,jquery,figma,matlab,visualstudio,cpp,c,linux,vim,bash,jupyter)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,scss,react,vite,ts,python,firebase,graphql,vscode,git,mui,tailwind,bootstrap,styledcomponents,jquery,figma,matlab,visualstudio,cpp,c,linux,vim,bash,jupyter,express,docker,nodejs)](https://skillicons.dev)
 
-<h3>
-  🤖 My Future Goals
-</h3> 
-
-[![My Skills](https://skillicons.dev/icons?i=nodejs,docker,express)](https://skillicons.dev)
 
 
   <h3>💻 GitHub Profile Stats</h3>
